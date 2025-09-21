@@ -21,6 +21,19 @@ int main()
 	int number;
 	int item;
 	SortedList<int> list;
+	list.PutItem(8);
+	list.PutItem(4);
+	list.PutItem(2);
+	list.PutItem(10);
+	if (list.Contains(4))
+	{
+		cout << "Item 4 exists" << endl;
+	}
+	if (! list.Contains(20))
+	{
+		cout << "Item 20 does NOT exist" << endl;
+	}
+
 
 	bool found;
 
